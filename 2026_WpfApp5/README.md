@@ -2,7 +2,7 @@
 ## ver1 (2026/11/25)
 新增 WPF 選課系統的 UI 與資料模型
 
-新增功能：
+### 新增功能：
 修改 MainWindow.xaml，設計選課系統的 UI，包括：
 視窗標題、Grid 行列定義、StackPanel、StatusBar。
 新增 TabControl，分為「以教師分類課程」與「所有課程」。
